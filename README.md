@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-photo.jpg" alt="Imam Mustafa Kamal, Ph.D." width="160">
+<img src="foto_kamal.jpg" alt="Imam Mustafa Kamal, Ph.D." width="160">
 
 # Imam Mustafa Kamal, Ph.D.
 ### Assistant Professor of Informatics
