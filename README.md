@@ -6,7 +6,7 @@
 <td valign="top">
 
 <h1>Imam Mustafa Kamal, Ph.D.</h1>
-<h3>Assistant Professor of Informatics</h3>
+<h3>Assistant Professor</h3>
 
 <p>
 <strong>Department of Informatics</strong><br>
