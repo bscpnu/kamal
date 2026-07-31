@@ -1,5 +1,22 @@
 <div align="center">
 
+<img src="profile-photo.jpg" alt="Imam Mustafa Kamal, Ph.D." width="160">
+
+# Imam Mustafa Kamal, Ph.D.
+### Assistant Professor of Informatics
+
+**Department of Informatics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia**
+
+[🏛️ ITS](https://www.its.ac.id/) ·
+[📰 Editor-in-Chief, JUTI](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam) ·
+[✉️ Email](mailto:imamkamal@its.ac.id) ·
+[🆔 ORCID](https://orcid.org/0000-0002-2959-8099) ·
+[🔬 Web of Science](https://www.webofscience.com/wos/author/record/AAC-2154-2021) ·
+[📚 Scopus](https://www.scopus.com/authid/detail.uri?authorId=57196244889)
+
+</div>
+<div align="center">
+
 # Imam Mustafa Kamal, Ph.D.
 ### Assistant Professor of Informatics
 **Department of Informatics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia**
