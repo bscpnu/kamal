@@ -44,7 +44,7 @@ This website provides an overview of my research, teaching, and opportunities fo
 | Artificial Intelligence Concept | Undergraduate |
 | Machine Learning | Undergraduate / Graduate |
 | Deep Learning | Graduate |
-| Advanced Biomedical Engineering | Graduate |
+| Advanced Biomedical Engineering | Undergraduate / Graduate |
 | Digital Image Processing | Undergraduate / Graduate |
 
 ---
