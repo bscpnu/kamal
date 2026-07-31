@@ -1,13 +1,18 @@
-<p>
-<img src="foto_kamal.jpeg" alt="Imam Mustafa Kamal, Ph.D." width="150" align="left" hspace="18" vspace="4">
-</p>
+<table>
+<tr>
+<td width="175" valign="top">
+<img src="foto_kamal.jpeg" alt="Imam Mustafa Kamal, Ph.D." width="150">
+</td>
+<td valign="top">
 
 <h1>Imam Mustafa Kamal, Ph.D.</h1>
 <h3>Assistant Professor of Informatics</h3>
 
-<p><strong>Department of Informatics<br>
-Institut Teknologi Sepuluh Nopember<br>
-Surabaya, Indonesia</strong></p>
+<p>
+<strong>Department of Informatics</strong><br>
+<strong>Institut Teknologi Sepuluh Nopember</strong><br>
+Surabaya, Indonesia
+</p>
 
 <p>
 <a href="https://www.its.ac.id/">🏛️ ITS</a> ·
@@ -18,33 +23,42 @@ Surabaya, Indonesia</strong></p>
 <a href="https://www.scopus.com/authid/detail.uri?authorId=57196244889">📚 Scopus</a>
 </p>
 
-<br clear="left">
+</td>
+</tr>
+</table>
 
-## 👋 About
+## About
 
-I am a researcher in **Artificial Intelligence**, **Machine Learning**, **Deep Learning**, and **Computer Vision**, with an emphasis on advanced representation learning for real-world applications. My work investigates discriminative, reliable, and efficient learning from complex, imbalanced, limited, and heterogeneous data. This page summarizes my research, teaching, publications, collaboration interests, and student opportunities.
+I am a researcher in **Artificial Intelligence**, **Machine Learning**, **Deep Learning**, and **Computer Vision**, with a particular interest in advanced representation learning for real-world applications. My work focuses on developing discriminative, reliable, and efficient learning methods for complex, imbalanced, limited, and heterogeneous data.
 
-## 🎓 Academic Background and Professional Experience
+## 📢 Graduate Student Opportunities
 
-| Period | Position or Degree | Institution |
+> I am currently looking for **two master's students (S2)** from the **Department of Informatics, Institut Teknologi Sepuluh Nopember**, to join my research projects. Interested students are encouraged to [✉️ contact me](mailto:imamkamal@its.ac.id?subject=Master%27s%20Student%20Research%20Opportunity).
+
+**Potential research areas:** Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision · Medical Image Analysis · Representation Learning · Long-Tailed Learning · Semi-Supervised Learning
+
+**Application materials:** Curriculum Vitae · Academic transcript · Brief statement of research interests · Preliminary proposal, when available
+
+## Academic and Professional Profile
+
+| Period | Role | Institution |
 |:---:|:---|:---|
 | 2024–Present | Assistant Professor | Institut Teknologi Sepuluh Nopember, Indonesia |
 | 2024–Present | Editor-in-Chief, [JUTI: Jurnal Ilmiah Teknologi Informasi](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam) | Institut Teknologi Sepuluh Nopember, Indonesia |
 | 2021–2023 | Postdoctoral Researcher | Pusan National University, South Korea |
 | 2016–2021 | Master's and Doctoral Degrees | Pusan National University, South Korea |
 
-## 🔬 Research Interests
+## Research Focus
 
-**Artificial Intelligence** · **Machine Learning** · **Deep Learning** · **Computer Vision** · **Biomedical Engineering** · **Medical Image Analysis** · **Representation Learning** · **Long-Tailed Learning**
-
-| Research Areas | Research Areas |
+| Core Areas | Applied Areas |
 |:---|:---|
-| Deep representation and metric learning | Long-tailed and imbalanced learning |
-| Semi-supervised and self-supervised learning | Ordinal classification and metric learning |
-| Medical image analysis and intelligent healthcare | Digital image processing and computer vision |
-| Generative learning for distributed data | AI for real-world decision-support systems |
+| Deep representation and metric learning | Medical image analysis |
+| Long-tailed and imbalanced learning | Intelligent healthcare systems |
+| Semi-supervised and self-supervised learning | Digital image processing |
+| Ordinal learning and ordinal metric learning | Computer vision applications |
+| Generative learning for distributed data | AI-enabled decision support |
 
-## 📚 Teaching
+## Teaching
 
 | Course | Level |
 |:---|:---|
@@ -54,7 +68,7 @@ I am a researcher in **Artificial Intelligence**, **Machine Learning**, **Deep L
 | Advanced Biomedical Engineering | Undergraduate and Graduate |
 | Digital Image Processing | Undergraduate and Graduate |
 
-## 📝 Selected Publications
+## Selected Publications
 
 | Year | Publication |
 |:---:|:---|
@@ -69,34 +83,36 @@ I am a researcher in **Artificial Intelligence**, **Machine Learning**, **Deep L
 
 [📚 View my complete publication record on Scopus](https://www.scopus.com/authid/detail.uri?authorId=57196244889)
 
-## 🎓 Student Supervision
+## Student Supervision
 
-> ### 📢 Two Master's Student Positions
-> I am looking for **two master's students (S2)** from the **Department of Informatics** to join my research projects. Interested students may [✉️ contact me](mailto:imamkamal@its.ac.id?subject=Master%27s%20Student%20Research%20Opportunity).
+I welcome applications from:
 
-**Current opportunities:** Undergraduate thesis students · Master's students · Research assistants · Academic collaborators
+- Undergraduate thesis students
+- Master's students
+- Research assistants
+- Students interested in academic collaboration
 
-**Research topics:** Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision · Medical Image Analysis · Digital Image Processing · Biomedical Engineering · Representation Learning · Long-Tailed Learning · Semi-Supervised Learning
-
-**Application materials:** Curriculum Vitae · Academic transcript · Brief research-interest statement · Preliminary proposal, when available
-
-Applicants from interdisciplinary backgrounds are welcome, particularly those interested in applying artificial intelligence to healthcare, engineering, science, and other real-world domains.
+Applicants from interdisciplinary backgrounds are encouraged to apply, particularly those interested in applying artificial intelligence to healthcare, engineering, science, and other real-world domains.
 
 [✉️ Contact me about student supervision](mailto:imamkamal@its.ac.id?subject=Student%20Supervision%20Inquiry)
 
-## 🤝 Research Collaboration
+## Research Collaboration
 
-I welcome collaborations with academics, clinicians, healthcare institutions, government organizations, industry partners, and students in **healthcare AI, medical imaging, biomedical engineering, computer vision, deep representation learning, long-tailed learning, intelligent healthcare systems, and AI for industrial and societal applications**.
+I welcome collaborations with researchers, clinicians, healthcare institutions, government organizations, industry partners, and students in the following areas:
 
-[✉️ Discuss a potential collaboration](mailto:imamkamal@its.ac.id?subject=Research%20Collaboration%20Inquiry)
+**Healthcare AI** · **Medical Imaging** · **Biomedical Engineering** · **Computer Vision** · **Deep Representation Learning** · **Long-Tailed Learning** · **Intelligent Healthcare Systems** · **AI for Industrial and Societal Applications**
 
-## 📰 Editorial Service
+[✉️ Discuss a research collaboration](mailto:imamkamal@its.ac.id?subject=Research%20Collaboration%20Inquiry)
 
-I have served as **Editor-in-Chief of JUTI: Jurnal Ilmiah Teknologi Informasi** since 2024. The journal is published by the Department of Informatics, Institut Teknologi Sepuluh Nopember. [📰 View the editorial team](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam)
+## Contact and Academic Profiles
 
-## 📫 Contact
-
-[✉️ Email](mailto:imamkamal@its.ac.id) · [🆔 ORCID](https://orcid.org/0000-0002-2959-8099) · [🔬 Web of Science](https://www.webofscience.com/wos/author/record/AAC-2154-2021) · [📚 Scopus](https://www.scopus.com/authid/detail.uri?authorId=57196244889) · [📰 JUTI](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam)
+| Platform | Profile |
+|:---|:---|
+| Email | [✉️ imamkamal@its.ac.id](mailto:imamkamal@its.ac.id) |
+| ORCID | [🆔 ORCID profile](https://orcid.org/0000-0002-2959-8099) |
+| Web of Science | [🔬 Researcher profile](https://www.webofscience.com/wos/author/record/AAC-2154-2021) |
+| Scopus | [📚 Author profile](https://www.scopus.com/authid/detail.uri?authorId=57196244889) |
+| JUTI | [📰 Editorial team](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam) |
 
 <div align="center">
 
