@@ -1,33 +1,37 @@
-<div align="center">
+<p>
+<img src="foto_kamal.jpeg" alt="Imam Mustafa Kamal, Ph.D." width="150" align="left" hspace="18" vspace="4">
+</p>
 
-<img src="foto_kamal.jpeg" alt="Imam Mustafa Kamal, Ph.D." width="160">
+<h1>Imam Mustafa Kamal, Ph.D.</h1>
+<h3>Assistant Professor of Informatics</h3>
 
-# Imam Mustafa Kamal, Ph.D.
-### Assistant Professor of Informatics
+<p><strong>Department of Informatics<br>
+Institut Teknologi Sepuluh Nopember<br>
+Surabaya, Indonesia</strong></p>
 
-**Department of Informatics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia**
+<p>
+<a href="https://www.its.ac.id/">🏛️ ITS</a> ·
+<a href="https://juti.if.its.ac.id/index.php/juti/about/editorialTeam">📰 Editor-in-Chief, JUTI</a> ·
+<a href="mailto:imamkamal@its.ac.id">✉️ Email</a><br>
+<a href="https://orcid.org/0000-0002-2959-8099">🆔 ORCID</a> ·
+<a href="https://www.webofscience.com/wos/author/record/AAC-2154-2021">🔬 Web of Science</a> ·
+<a href="https://www.scopus.com/authid/detail.uri?authorId=57196244889">📚 Scopus</a>
+</p>
 
-[🏛️ ITS](https://www.its.ac.id/) ·
-[📰 Editor-in-Chief, JUTI](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam) ·
-[✉️ Email](mailto:imamkamal@its.ac.id) ·
-[🆔 ORCID](https://orcid.org/0000-0002-2959-8099) ·
-[🔬 Web of Science](https://www.webofscience.com/wos/author/record/AAC-2154-2021) ·
-[📚 Scopus](https://www.scopus.com/authid/detail.uri?authorId=57196244889)
-
-</div>
-<div align="center">
-
-# Imam Mustafa Kamal, Ph.D.
-### Assistant Professor of Informatics
-**Department of Informatics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia**
-
-[🏛️ ITS](https://www.its.ac.id/) · [📰 Editor-in-Chief, JUTI](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam) · [✉️ Email](mailto:imamkamal@its.ac.id) · [🆔 ORCID](https://orcid.org/0000-0002-2959-8099) · [🔬 Web of Science](https://www.webofscience.com/wos/author/record/AAC-2154-2021) · [📚 Scopus](https://www.scopus.com/authid/detail.uri?authorId=57196244889)
-
-</div>
+<br clear="left">
 
 ## 👋 About
 
 I am a researcher in **Artificial Intelligence**, **Machine Learning**, **Deep Learning**, and **Computer Vision**, with an emphasis on advanced representation learning for real-world applications. My work investigates discriminative, reliable, and efficient learning from complex, imbalanced, limited, and heterogeneous data. This page summarizes my research, teaching, publications, collaboration interests, and student opportunities.
+
+## 🎓 Academic Background and Professional Experience
+
+| Period | Position or Degree | Institution |
+|:---:|:---|:---|
+| 2024–Present | Assistant Professor | Institut Teknologi Sepuluh Nopember, Indonesia |
+| 2024–Present | Editor-in-Chief, [JUTI: Jurnal Ilmiah Teknologi Informasi](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam) | Institut Teknologi Sepuluh Nopember, Indonesia |
+| 2021–2023 | Postdoctoral Researcher | Pusan National University, South Korea |
+| 2016–2021 | Master's and Doctoral Degrees | Pusan National University, South Korea |
 
 ## 🔬 Research Interests
 
@@ -88,7 +92,7 @@ I welcome collaborations with academics, clinicians, healthcare institutions, go
 
 ## 📰 Editorial Service
 
-I serve as **Editor-in-Chief of JUTI: Jurnal Ilmiah Teknologi Informasi**, published by the Department of Informatics, Institut Teknologi Sepuluh Nopember. [📰 View the editorial team](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam)
+I have served as **Editor-in-Chief of JUTI: Jurnal Ilmiah Teknologi Informasi** since 2024. The journal is published by the Department of Informatics, Institut Teknologi Sepuluh Nopember. [📰 View the editorial team](https://juti.if.its.ac.id/index.php/juti/about/editorialTeam)
 
 ## 📫 Contact
 
