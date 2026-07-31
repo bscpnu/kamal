@@ -76,45 +76,38 @@ My current research interests include:
 ### 2026
 
 **Metric-Aware Latent Oversampling for Long-Tailed Image Recognition**  
-*Neurocomputing*  
-[📄 View publication](https://www.sciencedirect.com/science/article/pii/S0925231226018606)
+*Neurocomputing*  [📄 View publication](https://www.sciencedirect.com/science/article/pii/S0925231226018606)
 
 ### 2025
 
 **A Distributive and Attentive Generative Model for Multi-Party Data Synthesis in Highly Imbalanced Data**  
-*Future Generation Computer Systems*  
-[📄 View publication](https://www.sciencedirect.com/science/article/pii/S0167739X25004601)
+*Future Generation Computer Systems*  [📄 View publication](https://www.sciencedirect.com/science/article/pii/S0167739X25004601)
 
 **Angular Triangle Distance for Ordinal Metric Learning**  
-*Applied Intelligence*  
-[📄 View publication](https://link.springer.com/article/10.1007/s10489-025-06630-y)
+*Applied Intelligence*  [📄 View publication](https://link.springer.com/article/10.1007/s10489-025-06630-y)
 
 ### 2024
 
 **Semi-Supervised Binary Classification with Latent Distance Learning**  
-*Advanced Engineering Informatics*  
-[📄 View publication](https://www.sciencedirect.com/science/article/pii/S1474034624000892)
+*Advanced Engineering Informatics*  [📄 View publication](https://www.sciencedirect.com/science/article/pii/S1474034624000892)
 
 ### 2023
 
 **Metric Learning as a Service with Covariance Embedding**  
-*IEEE Transactions on Services Computing*  
-[📄 View publication](https://ieeexplore.ieee.org/document/10100892/)
+*IEEE Transactions on Services Computing*  [📄 View publication](https://ieeexplore.ieee.org/document/10100892/)
 
 ### 2022
 
 **Cooperative Auto-Classifier Networks for Boosting Discriminant Capacity**  
-*Pattern Recognition Letters*
+*Pattern Recognition Letters* [📄 View publication](https://www.sciencedirect.com/science/article/pii/S0167865522002045)
 
 **Super-Encoder with Cooperative Autoencoder Networks**  
-*Pattern Recognition*  
-[📄 View publication](https://www.sciencedirect.com/science/article/pii/S0031320322000437)
+*Pattern Recognition*  [📄 View publication](https://www.sciencedirect.com/science/article/pii/S0031320322000437)
 
 ### 2020
 
 **Data Pixelization for Predicting Completion Time of Events**  
-*Neurocomputing*  
-[📄 View publication](https://www.sciencedirect.com/science/article/pii/S0925231219313293)
+*Neurocomputing*  [📄 View publication](https://www.sciencedirect.com/science/article/pii/S0925231219313293)
 
 > [📚 View my complete publication record on Scopus](https://www.scopus.com/authid/detail.uri?authorId=57196244889)
 
